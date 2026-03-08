@@ -262,6 +262,7 @@ function enableEventDelete(button){
                 }
 
                 item.remove();
+                listenPeople();
 
             }catch(error){
                 console.error("刪除失敗:", error);
@@ -356,6 +357,7 @@ addEventBtn.addEventListener("click", async function () {
 
         container.appendChild(item);
         */
+        listenPeople();
 
 
     }catch(error){
