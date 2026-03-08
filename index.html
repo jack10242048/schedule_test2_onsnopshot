@@ -1,0 +1,58 @@
+<!DOCTYPE html> 
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule Board</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+</head>
+<body>
+    <div class="main_container">
+        <div class="picture_area">
+            <p>日程表</p>
+            <div class="time_display" id="timeDisplay"></div>
+            
+            <div class="schedule_container">
+                
+            </div>
+
+            
+            <div class="people">
+                <div class="people_container_area">
+                    <span>未排人員</span>
+                    <div class="people_container dropzone"></div>
+                </div>
+                <div class="rest_people_container_area">
+                    <span>請假人員</span>
+                    <div class="rest_people_container dropzone"></div>
+                </div>
+                
+            </div>
+        </div>
+
+        
+
+
+        <div class="button_container">
+            <button id="addEventBtn">新增事件</button>
+            <button id="addPeopleBtn">新增人員</button>
+            <button onclick="capture()">截圖</button>
+        </div>
+
+        <div class="people_delete_container dropzone">
+            <span>拖到這裡刪除</span>
+        </div>
+
+    </div> 
+
+    <div id="loadingOverlay">
+        <div class="spinner"></div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+
+    
+</body>
+</html>
